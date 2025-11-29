@@ -1,0 +1,26 @@
+bibliotheque_mvc/
+    index.php
+    config/
+       config.php
+
+     model/
+        Database.php
+        Livre.php
+        Utilisateur.php
+        Emprunt.php
+
+    controller/
+        LivreController.php
+        UtilisateurController.php
+        EmpruntController.php
+
+    view/
+        livres/
+            liste.php
+            formulaire.php
+        utilisateurs/
+            liste.php
+            formulaire.php
+        emprunts/
+            liste.php
+            formulaire.php
